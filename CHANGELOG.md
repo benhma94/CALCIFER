@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.6.0 — 2026-12-04
+
+Version 0.5.2 → 0.6.0.
+
+- Fix ruff format check failing CI
+- Implement import functionality for CSL citation styles and enhance related UI components
+- Enhance UI for Library and Word add-in tabs on small screens
+- Fix race condition in `test_one_global_reference_can_link_to_multiple_projects` to ensure consistent test results
+- Implement resizable panes for Lists tab and enhance splitter handle visibility
+- Set default project list sorting to ascending by name and add corresponding test
+- Adjust artifact retention days based on dry run input in publish workflow
+
+Drafted from commit messages by the publish workflow.
+
 ## 0.5.2 — 2026-11-05
 
 Version 0.5.1 → 0.5.2.
