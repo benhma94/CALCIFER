@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6.1 — 2026-12-05
+
+Version 0.6.0 → 0.6.1.
+
+- Word bibliographies now put each entry in its own paragraph with Word's Bibliography style,
+  so every entry gets a hanging indent and paragraph spacing. Existing bibliographies keep
+  working; insert a new one to get the paragraph layout.
+- CSL styles can opt in to parentheses around parenthetical citations
+  (`calcifer:parenthetical-prefix` / `-suffix`), for house styles that put the year in brackets.
+- Library tab: fewer buttons. **Import from Zotero** now also copies attachments, and the
+  CSL JSON import/export buttons are gone.
+
 ## 0.6.0 — 2026-12-04
 
 Version 0.5.2 → 0.6.0.
