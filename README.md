@@ -10,7 +10,7 @@ in one desktop app. Your data stays on your machine.
 - **Projects and tasks:** project metadata lives as plain YAML in each project's
   `.calcifer` folder, so it stays readable and works with Git.
 - **Reference library:** a global library with search, tags, notes, PDF preview,
-  CSL JSON import/export, Zotero import, and optional DOI lookup.
+  Zotero import, and optional DOI lookup.
 - **Citations in Word:** insert and refresh citations and bibliographies in desktop
   Word, rendered locally with Pandoc.
 - **Writing checks:** deterministic, offline style checks, with optional local
