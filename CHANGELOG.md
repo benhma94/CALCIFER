@@ -1,5 +1,36 @@
 # Changelog
 
+## 1.0.0 — 2026-12-11
+
+Version 0.6.1 → 1.0.0.
+
+A redesign of the desktop app. Your projects, lists, references and settings carry over
+unchanged.
+
+- **Home is now a "Next" ledger.** It lists each active project's next action and every open
+  task, grouped Overdue, This week, Later and No date, with an Active roster beside it. One line
+  of figures replaces the four summary cards. Enter or double-click on a next action opens the
+  project with its Next action field ready to edit.
+- **Faster navigation.** The sidebar adds an Active list of your active projects and lists, and
+  a **Go to** field at the top filters projects, lists and references as you type (Ctrl+K).
+- **Project brief.** Every project tab now shows the project's name, status, stage, priority,
+  an editable **Next action**, a one-line Git summary and Open folder. The Overview tab is laid
+  out in two columns.
+- **Fewer buttons.** Each page has one main action; the rest move into a **More** menu, the
+  right-click menu and keyboard shortcuts. On task tables: Enter edits, Ctrl+Enter completes,
+  Delete asks first, and Ctrl+Up / Ctrl+Down move a task.
+- **No pop-up dialogs.** Errors, notices and delete confirmations now appear in place, as
+  banners and inline confirm bars. Each list also shows its own loading, empty and error states.
+- **Status bar.** The bottom of the window shows the current page's figures and its latest
+  time stamp, such as "Saved" or "Library loaded".
+- **New look.** Warm neutral colours with flame orange as the one accent. The accent colour
+  setting is gone; Light, Dark and System modes stay. Keyboard focus, selected rows and field
+  borders are easier to see.
+- **Word add-in.** The Citations tab is laid out in two columns with no nested scrolling.
+  Quick Cite chips no longer have a remove button: Backspace removes the selected chip, or the
+  last one.
+- **Settings** opens on Locations. Back buttons read "Back to Projects" and "Back to Library".
+
 ## 0.6.1 — 2026-12-05
 
 Version 0.6.0 → 0.6.1.
