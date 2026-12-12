@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.1 — 2026-12-12
+
+Version 1.0.0 → 1.0.1.
+
+- Skip rebuilding the Home deadlines ledger when nothing changed
+- Speed up project refresh with batched index reads
+- Show the project brief's status, type, stage and priority as tags
+- Open tasks and notes with a single click
+- Let the Home Active roster fill the right rail's height
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.0 — 2026-12-11
 
 Version 0.6.1 → 1.0.0.
