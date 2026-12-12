@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2 — 2026-12-12
+
+Version 1.0.1 → 1.0.2.
+
+- Let a project's next action be one of its tasks (#41)
+- Make the Home rail resizable and remember the window layout (#40)
+- Run release source checks beside the Windows build (#39)
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.1 — 2026-12-12
 
 Version 1.0.0 → 1.0.1.
