@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.3 — 2026-12-13
+
+Version 1.0.2 → 1.0.3.
+
+- Separate the sidebar's Active list from the destinations; hide it on Home (#42)
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.2 — 2026-12-12
 
 Version 1.0.1 → 1.0.2.
