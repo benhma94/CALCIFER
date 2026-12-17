@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.6 — 2026-12-17
+
+Version 1.0.5 → 1.0.6.
+
+- Hide the navigator's Active section on Settings too
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.5 — 2026-12-17
 
 Version 1.0.4 → 1.0.5.
