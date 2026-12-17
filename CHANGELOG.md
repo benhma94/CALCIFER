@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.4 — 2026-12-15
+
+Version 1.0.3 → 1.0.4.
+
+- Implement backup retention policy for primary YAML files; prune old backups after writes
+- eanign
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.3 — 2026-12-13
 
 Version 1.0.2 → 1.0.3.
