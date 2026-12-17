@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7 — 2026-12-17
+
+Version 1.0.6 → 1.0.7.
+
+- Settings: combine Appearance and Startup into a General tab, shown first
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.6 — 2026-12-17
 
 Version 1.0.5 → 1.0.6.
