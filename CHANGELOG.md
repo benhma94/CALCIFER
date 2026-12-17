@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.5 — 2026-12-17
+
+Version 1.0.4 → 1.0.5.
+
+- Show a note's tasks as a styled table; docs and screenshots
+- Fix type check and format for note tasks
+- Add tasks from the notes tab with Ctrl+T
+- Keep single-line fields at 30 px with any font
+- Line up buttons, headings and fields on the project page
+
+Drafted from commit messages by the publish workflow.
+
 ## 1.0.4 — 2026-12-15
 
 Version 1.0.3 → 1.0.4.
