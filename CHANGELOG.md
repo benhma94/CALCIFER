@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.8 — 2026-12-22
+
+Version 1.0.7 → 1.0.8.
+
+- Search: press Ctrl+K and choose "Search all text" to find words inside your PDFs, paper notes,
+  project notes and tasks
+- Search: a PDF result opens at the matching page with the words marked, and "Back to Search"
+  returns to your results
+- Search: PDFs are read in the background after CALCIFER starts, so the first results may be
+  incomplete. The index stays on your computer. Scanned PDFs without text can't be searched
+
 ## 1.0.7 — 2026-12-17
 
 Version 1.0.6 → 1.0.7.
