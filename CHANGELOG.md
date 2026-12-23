@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.9 — 2026-12-23
+
+Version 1.0.8 → 1.0.9.
+
+- Library: drag over text in a paper's PDF and press Highlight to keep it. The new Highlights tab
+  lists what you marked, with a comment and the printed page. The PDF itself is not changed
+- Word: put a highlight into your document as a quote with its citation and page, from the
+  Highlights tab or the citation bar. One Undo removes both
+- Library: Import from Zotero also brings in highlights and underlines made in Zotero's PDF
+  reader, with their comments. Import again to add newer ones; changes you made in CALCIFER stay
+- Search: "Search all text" also finds highlights, by quote or comment
+
 ## 1.0.8 — 2026-12-22
 
 Version 1.0.7 → 1.0.8.
