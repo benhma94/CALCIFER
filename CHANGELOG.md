@@ -1,5 +1,29 @@
 # Changelog
 
+## 1.0.10 — 2026-12-23
+
+Version 1.0.9 → 1.0.10.
+
+- Library: the new Related tab beside a paper lists the papers in your library closest to it, with
+  the reason. Press "Look up links" once to fetch citation links from OpenAlex, which sends the DOIs
+  of your papers. Nothing is looked up until you press it
+- Library: a Map tab draws how your papers cite each other, for the whole library or one project
+- Library: a Missing papers tab lists papers that yours often cite but your library doesn't have.
+  Add them, or hide the ones you don't want
+- Projects: research projects get a Matrix tab, one table with the notes of all linked papers. Search,
+  filter and sort it, edit notes in place, copy the table, or export it to Word with a reference list
+- Projects: a Paper check tab reads your paper in Word before you submit and lists what to fix, with
+  a way to each place in the document. "Look up retractions" sends the DOIs of the cited papers to
+  Crossref and lists retractions and corrections
+- Projects: research projects get a Results tab. Pick a number in an Excel or CSV file and put it in
+  your paper. When the file changes, CALCIFER shows which numbers are out of date and can update them
+  in Word. Your results files are only read, never changed
+- Projects: research projects get a Submissions tab for journals, rounds, dates and decisions. Paste
+  a decision letter to split it into comments, write a response to each, and export the response
+  letter to Word
+- Library: two computers can edit different notes of the same paper without losing either edit
+- Search: "Search all text" also finds reviewer comments and your responses
+
 ## 1.0.9 — 2026-12-23
 
 Version 1.0.8 → 1.0.9.
