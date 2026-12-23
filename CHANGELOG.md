@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.11 — 2026-12-23
+
+Version 1.0.10 → 1.0.11.
+
+- Library: the Map tab has a search box. Type a title, author, year, journal, DOI, citation key or
+  tag to mark the matching papers on the map and fade the rest. The matches are listed beside the
+  map, with the reason for any paper that is not on it. Ctrl+F goes to the box, and Esc clears it
+
 ## 1.0.10 — 2026-12-23
 
 Version 1.0.9 → 1.0.10.
