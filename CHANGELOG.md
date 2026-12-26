@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.0.12 — 2026-12-25
+
+Version 1.0.11 → 1.0.12.
+
+- Portfolio: a new page, after Projects in the sidebar, lists what waits on you across all your
+  projects. It reads each project's status file (`docs/STATUS.md`, `STATUS.md`, `docs/PLAN.md`,
+  `PLAN.md` or `docs/BACKLOG.md`, the first it finds) and shows the open items under headings such
+  as Decisions, Owner or Questions for, and lines that start with "Decide"
+- Portfolio: double-click an item to open its file, or choose More > Open on GitHub. The page updates
+  within a few seconds when a status file changes. It only reads your files and never changes them
+
 ## 1.0.11 — 2026-12-23
 
 Version 1.0.10 → 1.0.11.
