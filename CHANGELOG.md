@@ -1,5 +1,34 @@
 # Changelog
 
+## 1.0.13 — 2026-12-29
+
+Version 1.0.12 → 1.0.13.
+
+- Library: Attach PDF copies a PDF into your library and links it to the paper. Choose the file, or
+  drop it anywhere on an open paper. Your original file is only read, never moved
+- Library: a paper's Attachments list shows file names instead of full links
+- Tasks and notes: Delete, in projects and on the Lists page, now acts at once and offers Undo until
+  you leave the project or list. There is no longer a question to confirm first
+- Tasks: a late task says how late it is ("2026-12-26, 3 days late") and stays red when selected
+- Home: press Ctrl+Enter to complete the selected task, or right-click it to complete, cancel,
+  reschedule or move it. All but a move offer Undo
+- Home: in a narrow window, task titles keep their room
+- Shortcuts on every page: Ctrl+N starts a task, Alt+Left goes back, and Ctrl+1 to Ctrl+7 open the
+  sidebar pages. Ctrl+F stays on the page or tab you are on
+- Projects: the Tasks, Results and Submissions tabs show how many items need attention
+- Projects: a shorter header, with less-used actions under More, and tabs that line up
+- Waiting on me: the new name of the Portfolio page
+- Settings: under General, set Text size to Large to make text bigger everywhere. Some pages then
+  need a window wider than 1024 pixels
+- Layout: column widths and panel sizes you drag are remembered on each computer
+- Word: the Writing check page explains how to start, and shows an issue's buttons only when an
+  issue is selected
+- Small animations show where a deleted row, a chosen tab or the sidebar highlight went. They are
+  off when Animation effects is off in Windows
+- Accessibility: fields, tables and lists that had no name for screen readers now have one
+- Fix: the due date calendar no longer squashes its month arrows
+- Fix: a long journal name no longer makes the reviewer comments page too wide
+
 ## 1.0.12 — 2026-12-25
 
 Version 1.0.11 → 1.0.12.
