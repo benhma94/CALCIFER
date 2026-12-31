@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.16 — 2026-12-31
+
+Version 1.0.15 → 1.0.16.
+
+- Waiting on me: click a project's row to fold or unfold its items; More has Collapse all and
+  Expand all
+- Waiting on me: each project's row shows how many items it has
+- Waiting on me: while the page is open, projects keep their places after Mark done and other
+  changes; Reread, or leaving the page and coming back, sorts them again
+
 ## 1.0.15 — 2026-12-31
 
 Version 1.0.14 → 1.0.15.
