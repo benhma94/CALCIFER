@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.15 — 2026-12-31
+
+Version 1.0.14 → 1.0.15.
+
+- Waiting on me: each project's list now comes from the "Next steps for Ben" section of the
+  status.md at its root. A project without that section is named in a short note instead
+- Waiting on me: an item that wraps onto more than one line shows as one whole row, and Mark done
+  removes all of its lines
+
 ## 1.0.14 — 2026-12-31
 
 Version 1.0.13 → 1.0.14.
