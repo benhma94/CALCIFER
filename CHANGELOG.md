@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.0.14 — 2026-12-31
+
+Version 1.0.13 → 1.0.14.
+
+- Waiting on me: select an item and choose Add as task (or press Ctrl+T, or right-click) to add it
+  to its project's tasks. More > Link to task adds it to a task you already have
+- Waiting on me: a new Task column shows the status of an item's task, and More > Open task opens
+  it on the project page
+- Waiting on me: Mark done removes the item, and any lines under it, from the project's status
+  file. Undo puts it back
+- Waiting on me: a heading that names you in brackets, such as "Next steps (your name unless marked)",
+  now counts as yours. Headings for settled decisions, such as "Decisions that still apply", no
+  longer show as waiting on you
+
 ## 1.0.13 — 2026-12-29
 
 Version 1.0.12 → 1.0.13.
